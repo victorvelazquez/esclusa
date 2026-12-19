@@ -1,4 +1,4 @@
-# Esclusa
+# Kletus
 
 A quality gate for code written by AI agents.
 
